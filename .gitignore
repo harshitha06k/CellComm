@@ -1,0 +1,87 @@
+# Raw and derived expression data (never include in public source uploads)
+Data/raw_data_10x.txt
+Data/meta_10x.txt
+Data/processed/
+CNN_ANN/Data/meta_10x.txt
+
+# Duplicate metric/plot copies; canonical historical outputs live in results/original_cnn_results/.
+CNN_ANN/cnn_models/*_results.json
+CNN_ANN/model_comparison/alexnet_comparison.png
+CNN_ANN/model_comparison/alexnet_results.png
+CNN_ANN/model_comparison/googlenet_comparison.png
+CNN_ANN/model_comparison/googlenet_results.png
+CNN_ANN/model_comparison/lenet_comparison.png
+CNN_ANN/model_comparison/lenet_results.png
+CNN_ANN/model_comparison/resnet_results.png
+CNN_ANN/model_comparison/rnn_comparison.png
+CNN_ANN/model_comparison/vggnet_comparison.png
+CNN_ANN/model_comparison/vggnet_results.png
+CNN_ANN/model_comparison/zfnet_comparison.png
+CNN_ANN/model_comparison/zfnet_results.png
+CNN_ANN/results_explanation.pdf
+
+# Reference article PDFs are cited in the documentation; upload only with permission.
+CellPhoneDB_v20_Inferring_cell-cell_communication_.pdf
+CNN_ANN/CellPhoneDB_v20_Inferring_cell-cell_communication_.pdf
+
+# CellPhoneDB database files are excluded pending explicit redistribution permission.
+# Keep only the provenance manifest (checksums, source, version and license status).
+Data/database/cellphonedb_v2/*
+!Data/database/cellphonedb_v2/provenance.json
+Data/database/cellphonedb_v2/**/*
+!Data/database/cellphonedb_v2/provenance.json
+
+# Generated analysis outputs and large intermediate tables.
+results/stage*/
+results/**/interaction_scores.csv
+results/**/database_gene_expression.npz
+results/**/expression_summary.csv
+*.sqlite-wal
+*.sqlite-shm
+*.db-journal
+
+# Python bytecode, test caches, and temporary test workspaces.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_*
+pytest-cache-files-*/
+.bounded-analysis-test-*/
+tests/tmp*/
+tests/**/tmp*/
+.ipynb_checkpoints/
+*.tmp
+*.temp
+*.log
+
+# Virtual environments and local Python tooling.
+.venv/
+venv/
+env/
+ENV/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Credentials and local environment files.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Machine-specific editor and operating-system files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.bak
+*.orig

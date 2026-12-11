@@ -1,0 +1,91 @@
+{
+  "database_name": "CellPhoneDB curated interaction database",
+  "database_version": "v2.0.0",
+  "download_date": "2026-12-11",
+  "source_repository": "https://github.com/ventolab/cellphonedb-data",
+  "source_tag": "v2.0.0",
+  "source_commit": "05d95adc6ebb3546f302c8ec422d1b86594cd8df",
+  "download_urls": {
+    "cellphone.db": "https://raw.githubusercontent.com/ventolab/cellphonedb-data/05d95adc6ebb3546f302c8ec422d1b86594cd8df/cellphone.db",
+    "complex_input.csv": "https://raw.githubusercontent.com/ventolab/cellphonedb-data/05d95adc6ebb3546f302c8ec422d1b86594cd8df/data/complex_input.csv",
+    "gene_input.csv": "https://raw.githubusercontent.com/ventolab/cellphonedb-data/05d95adc6ebb3546f302c8ec422d1b86594cd8df/data/gene_input.csv",
+    "interaction_input.csv": "https://raw.githubusercontent.com/ventolab/cellphonedb-data/05d95adc6ebb3546f302c8ec422d1b86594cd8df/data/interaction_input.csv",
+    "metadata.json": "https://raw.githubusercontent.com/ventolab/cellphonedb-data/05d95adc6ebb3546f302c8ec422d1b86594cd8df/metadata.json",
+    "protein_input.csv": "https://raw.githubusercontent.com/ventolab/cellphonedb-data/05d95adc6ebb3546f302c8ec422d1b86594cd8df/data/protein_input.csv"
+  },
+  "files": {
+    "cellphone.db": {
+      "sha256": "0aa51e571d75a9beb08be0cfa6c46e205730879f02a0921377c9cc29b617dc16",
+      "bytes": 335872
+    },
+    "complex_input.csv": {
+      "sha256": "8f6585073d7c49fe2dfd3c2fc028fc028b7f1e7f5c336342b5563d2b0e0c6c16",
+      "bytes": 16038
+    },
+    "gene_input.csv": {
+      "sha256": "090685d914a9f722955ca9140acebca789587b11e3995ef3ac160c181cf18c1a",
+      "bytes": 44156
+    },
+    "interaction_input.csv": {
+      "sha256": "8e5fdcd3e08e3b1690457fda6b06c088f100674cabde7ff62711d9d09a239956",
+      "bytes": 104812
+    },
+    "metadata.json": {
+      "sha256": "ca6aaf6530206e917ccc5414755a64a0bb1c0b363c468bbce6bfc6395f77a182",
+      "bytes": 1082
+    },
+    "protein_input.csv": {
+      "sha256": "031a05672f105bda97aab1fc5facf0d79ee6849e4ddd01c065d0b5d12c9fb929",
+      "bytes": 99547
+    }
+  },
+  "license": {
+    "status": "unverified_for_database_files",
+    "finding": "No standalone license file or explicit database-data license was located at the pinned data repository release. The separate CellPhoneDB software package identifies MIT, which is not treated as a license for these database contents.",
+    "redistribution_permission": "not verified; do not redistribute until the rights holder clarifies applicable terms",
+    "local_copy": "Stored locally for this project as requested; this does not assert redistribution permission."
+  },
+  "source_publication": {
+    "citation": "Efremova M, Vento-Tormo M, Teichmann SA, Vento-Tormo R. CellPhoneDB: inferring cell-cell communication from combined expression of multi-subunit ligand-receptor complexes. Nature Protocols. 2020;15:1484-1506.",
+    "doi": "10.1038/s41596-020-0292-x",
+    "url": "https://www.nature.com/articles/s41596-020-0292-x"
+  },
+  "gene_identifier_conventions": {
+    "scope": "Human gene/protein interaction resource",
+    "gene_input_fields": [
+      "gene_name",
+      "uniprot",
+      "hgnc_symbol",
+      "ensembl"
+    ],
+    "expression_identifier_format_observed": "SYMBOL_ENSG... (symbol and Ensembl stable ID joined with underscore)",
+    "mapping_policy": "Prefer exact Ensembl stable ID parsed from the composite expression identifier; use exact HGNC/gene_name aliases only when no Ensembl component is available; preserve ambiguous aliases.",
+    "dataset_alignment": {
+      "expression_gene_rows": 31764,
+      "database_unique_ensembl_ids": 1251,
+      "database_ensembl_ids_found": 955,
+      "database_gene_coverage_fraction": 0.7633892885691447,
+      "dataset_gene_ids_mapped": 955,
+      "dataset_gene_mapping_fraction": 0.030065482936657853,
+      "ambiguous_dataset_ids": 0
+    }
+  },
+  "validated_records": {
+    "interactions": 1396,
+    "gene_mapping_rows": 1252,
+    "protein_rows": 978,
+    "complexes": 112,
+    "complex_subunit_relationships": 230,
+    "multi_subunit_complexes": 112,
+    "complex_composition": {
+      "two_subunits": 106,
+      "three_subunits": 6
+    }
+  },
+  "newer_release_note": {
+    "version": "v5.0.0",
+    "included": false,
+    "source": "https://github.com/ventolab/cellphonedb-data/releases/tag/v5.0.0",
+    "reason": "Investigated as current optional release; not substituted for the v2.0.0 records."
+  }
+}

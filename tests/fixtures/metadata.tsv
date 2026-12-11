@@ -1,0 +1,5 @@
+﻿cell	Fetus	location	final_cluster	annotation
+cell0	D6	Decidua	0	typeA
+cell1	D6	Placenta	1	typeB
+cell2	D7	Decidua	2	typeA
+cell3	D7	Placenta	3	typeB

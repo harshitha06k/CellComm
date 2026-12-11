@@ -1,0 +1,28 @@
+{
+  "analysis_name": "cellphonedb_v2_full_dataset",
+  "database_version": "v2.0.0",
+  "expression": "Data/raw_data_10x.txt",
+  "metadata": "Data/meta_10x.txt",
+  "database": "Data/database/cellphonedb_v2",
+  "cache": "Data/processed/expression_sparse",
+  "output": "results/stage7_full_v2_1000perm",
+  "cell_type_column": "annotation",
+  "cell_selection": "all cells; max_cells unset",
+  "gene_selection": "all CellPhoneDB v2 Ensembl identifiers present in the dataset; max_genes and gene_list unset",
+  "interaction_selection": "all v2.0.0 database records; max_interactions and interaction_list unset; non-directional, unmapped, or incomplete records are retained in coverage and marked unavailable",
+  "normalization": {
+    "method": "per-cell library-size scaling followed by log1p",
+    "target_sum": 10000.0,
+    "fit_scope": "fixed per-cell scaling; no data-fitted transformation parameters"
+  },
+  "expression_threshold_percent": 10.0,
+  "permutations": 1000,
+  "random_seed": 42,
+  "multiple_testing": "Benjamini-Hochberg over tested interaction-by-sender-receiver rows",
+  "fdr_alpha": 0.05,
+  "chunk_rows": 128,
+  "profile": true,
+  "same_fetus_different_fetus_proxy_baseline": "separate; not used as the biological cell-type label or interaction endpoint",
+  "result_batch_size": 10000,
+  "checkpoint_interval": 10
+}

@@ -1,0 +1,24 @@
+[paths]
+metadata = "Data/meta_10x.txt"
+expression = "Data/raw_data_10x.txt"
+sparse_cache = "Data/processed/expression_sparse"
+
+[loading]
+metadata_index_column = 0
+gene_index_column = 0
+chunk_rows = 128
+strict_cell_alignment = true
+
+[normalization]
+method = "cpm_log1p"
+target_sum = 10000.0
+top_genes = 200
+gene_scaling = "standard"
+
+[splitting]
+# Fetus is the available sample/developmental grouping; no donor ID is supplied.
+strategy = "group"
+group_column = "Fetus"
+test_size = 0.2
+validation_size = 0.1
+random_seed = 42
